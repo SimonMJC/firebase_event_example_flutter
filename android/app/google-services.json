@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "441962906705",
+    "project_id": "test-log-db890",
+    "storage_bucket": "test-log-db890.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:441962906705:android:4717157a74ecc41cf2e470",
+        "android_client_info": {
+          "package_name": "com.example.firebase_event"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlcrJG3W__oIkb4zu0aJOBXSJDXxK5Idk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
